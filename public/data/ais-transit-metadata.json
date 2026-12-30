@@ -1,0 +1,31 @@
+{
+  "datasetName": "NOAA MarineCadastre AIS Transit Count 2025",
+  "fileName": "ais-transit-count-2025.tif",
+  "fileSizeMb": 534.46,
+  "format": "GeoTIFF (Tiled 512x512, LZW Compression)",
+  "crs": "EPSG:3857",
+  "crsName": "WGS 84 / Pseudo-Mercator (EPSG:3857)",
+  "width": 360676,
+  "height": 56286,
+  "totalPixels": 20301009336,
+  "resolutionMeters": 100.0,
+  "nodata": 0.0,
+  "bands": 1,
+  "dataType": "uint32",
+  "temporalCoverage": "Calendar Year 2025 (Annual Aggregate)",
+  "geographicCoverage": {
+    "description": "United States Exclusive Economic Zone (EEZ) & Contiguous Continental Shelf",
+    "latMin": 9.9999,
+    "latMax": 51.7079,
+    "lonMin": -174.0007,
+    "lonMax": 150.0001
+  },
+  "globalStatistics": {
+    "count": 371149894.0,
+    "min": 1.0,
+    "max": 129910.0,
+    "mean": 10.15,
+    "median": 1.0,
+    "stddev": 173.91
+  }
+}

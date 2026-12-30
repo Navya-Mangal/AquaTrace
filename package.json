@@ -1,0 +1,20 @@
+{
+  "name": "aqua-trace",
+  "version": "1.0.0",
+  "description": "AquaTrace: Oil Spill Detection & Vessel Attribution System",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:ai": "node --env-file=.env server.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.47.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AquaTrace • Oil Spill Detection & Vessel Attribution System | SIH 2026</title>
+    <meta name="description" content="AquaTrace: High-precision maritime intelligence platform combining Sentinel-1 SAR satellite imagery, Lagrangian leeway drift backtracking, and AIS vessel correlation for evidence-based oil spill attribution." />
+    
+    <!-- Preconnect & Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+    <style>
+      @media print {
+        .no-print, .top-header, .nav-tabs-bar {
+          display: none !important;
+        }
+        body, #app, .evidence-report-view {
+          background: #ffffff !important;
+          color: #000000 !important;
+          padding: 0 !important;
+        }
+        .param-card, .attribution-table {
+          border: 1px solid #ccc !important;
+          background: #fafafa !important;
+          color: #000 !important;
+        }
+        .param-card-value, th, td {
+          color: #000 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

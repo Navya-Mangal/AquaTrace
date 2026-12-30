@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "datasetName": "NOAA MarineCadastre AIS Transit Count 2025",
+    "fileName": "ais-transit-count-2025.tif",
+    "fileSizeMb": 534.46,
+    "format": "GeoTIFF (Tiled 512x512, LZW Compression)",
+    "crs": "EPSG:3857",
+    "crsName": "WGS 84 / Pseudo-Mercator (EPSG:3857)",
+    "width": 360676,
+    "height": 56286,
+    "totalPixels": 20301009336,
+    "resolutionMeters": 100.0,
+    "nodata": 0.0,
+    "bands": 1,
+    "dataType": "uint32",
+    "temporalCoverage": "Calendar Year 2025 (Annual Aggregate)",
+    "geographicCoverage": {
+      "description": "United States Exclusive Economic Zone (EEZ) & Contiguous Continental Shelf",
+      "latMin": 9.9999,
+      "latMax": 51.7079,
+      "lonMin": -174.0007,
+      "lonMax": 150.0001
+    },
+    "globalStatistics": {
+      "count": 371149894.0,
+      "min": 1.0,
+      "max": 129910.0,
+      "mean": 10.15,
+      "median": 1.0,
+      "stddev": 173.91
+    }
+  },
+  "radiusStats": {
+    "gulf-of-mexico": {
+      "5km": {
+        "radiusKm": 5,
+        "totalTransits": 101077,
+        "activeCells": 7670,
+        "totalCells": 7843,
+        "coveragePct": 97.8,
+        "meanActiveDensity": 13.18,
+        "meanOverallDensity": 12.89,
+        "maxDensity": 58,
+        "medianDensity": 8.0,
+        "p90": 34.0,
+        "p95": 41.0,
+        "trafficDensity": "HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of high vessel traffic. Within a 5 km radius, 101,077 annual transits were recorded across 7,670 active 100m cells (97.8% navigable coverage), with a peak cell density of 58 transits/year."
+      },
+      "10km": {
+        "radiusKm": 10,
+        "totalTransits": 465962,
+        "activeCells": 29879,
+        "totalCells": 31415,
+        "coveragePct": 95.1,
+        "meanActiveDensity": 15.59,
+        "meanOverallDensity": 14.83,
+        "maxDensity": 76,
+        "medianDensity": 8.0,
+        "p90": 41.0,
+        "p95": 48.0,
+        "trafficDensity": "HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of high vessel traffic. Within a 10 km radius, 465,962 annual transits were recorded across 29,879 active 100m cells (95.1% navigable coverage), with a peak cell density of 76 transits/year."
+      },
+      "25km": {
+        "radiusKm": 25,
+        "totalTransits": 1770056,
+        "activeCells": 179848,
+        "totalCells": 196319,
+        "coveragePct": 91.6,
+        "meanActiveDensity": 9.84,
+        "meanOverallDensity": 9.02,
+        "maxDensity": 187,
+        "medianDensity": 4.0,
+        "p90": 27.0,
+        "p95": 40.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 25 km radius, 1,770,056 annual transits were recorded across 179,848 active 100m cells (91.6% navigable coverage), with a peak cell density of 187 transits/year."
+      },
+      "50km": {
+        "radiusKm": 50,
+        "totalTransits": 5241029,
+        "activeCells": 677026,
+        "totalCells": 785347,
+        "coveragePct": 86.2,
+        "meanActiveDensity": 7.74,
+        "meanOverallDensity": 6.67,
+        "maxDensity": 1274,
+        "medianDensity": 4.0,
+        "p90": 18.0,
+        "p95": 29.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 50 km radius, 5,241,029 annual transits were recorded across 677,026 active 100m cells (86.2% navigable coverage), with a peak cell density of 1,274 transits/year."
+      }
+    },
+    "santa-barbara": {
+      "5km": {
+        "radiusKm": 5,
+        "totalTransits": 1193033,
+        "activeCells": 7843,
+        "totalCells": 7843,
+        "coveragePct": 100.0,
+        "meanActiveDensity": 152.11,
+        "meanOverallDensity": 152.11,
+        "maxDensity": 4772,
+        "medianDensity": 70.0,
+        "p90": 383.0,
+        "p95": 484.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 5 km radius, 1,193,033 annual transits were recorded across 7,843 active 100m cells (100.0% navigable coverage), with a peak cell density of 4,772 transits/year."
+      },
+      "10km": {
+        "radiusKm": 10,
+        "totalTransits": 3846604,
+        "activeCells": 31415,
+        "totalCells": 31415,
+        "coveragePct": 100.0,
+        "meanActiveDensity": 122.44,
+        "meanOverallDensity": 122.44,
+        "maxDensity": 4772,
+        "medianDensity": 61.0,
+        "p90": 321.0,
+        "p95": 404.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 10 km radius, 3,846,604 annual transits were recorded across 31,415 active 100m cells (100.0% navigable coverage), with a peak cell density of 4,772 transits/year."
+      },
+      "25km": {
+        "radiusKm": 25,
+        "totalTransits": 33033170,
+        "activeCells": 182497,
+        "totalCells": 196319,
+        "coveragePct": 93.0,
+        "meanActiveDensity": 181.01,
+        "meanOverallDensity": 168.26,
+        "maxDensity": 24487,
+        "medianDensity": 63.0,
+        "p90": 323.0,
+        "p95": 489.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 25 km radius, 33,033,170 annual transits were recorded across 182,497 active 100m cells (93.0% navigable coverage), with a peak cell density of 24,487 transits/year."
+      },
+      "50km": {
+        "radiusKm": 50,
+        "totalTransits": 54139320,
+        "activeCells": 518710,
+        "totalCells": 785347,
+        "coveragePct": 66.0,
+        "meanActiveDensity": 104.37,
+        "meanOverallDensity": 68.94,
+        "maxDensity": 24487,
+        "medianDensity": 34.0,
+        "p90": 193.0,
+        "p95": 321.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 50 km radius, 54,139,320 annual transits were recorded across 518,710 active 100m cells (66.0% navigable coverage), with a peak cell density of 24,487 transits/year."
+      }
+    },
+    "chesapeake-bay": {
+      "5km": {
+        "radiusKm": 5,
+        "totalTransits": 257137,
+        "activeCells": 7843,
+        "totalCells": 7843,
+        "coveragePct": 100.0,
+        "meanActiveDensity": 32.79,
+        "meanOverallDensity": 32.79,
+        "maxDensity": 898,
+        "medianDensity": 29.0,
+        "p90": 50.0,
+        "p95": 68.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 5 km radius, 257,137 annual transits were recorded across 7,843 active 100m cells (100.0% navigable coverage), with a peak cell density of 898 transits/year."
+      },
+      "10km": {
+        "radiusKm": 10,
+        "totalTransits": 1833341,
+        "activeCells": 31415,
+        "totalCells": 31415,
+        "coveragePct": 100.0,
+        "meanActiveDensity": 58.36,
+        "meanOverallDensity": 58.36,
+        "maxDensity": 898,
+        "medianDensity": 30.0,
+        "p90": 141.0,
+        "p95": 189.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 10 km radius, 1,833,341 annual transits were recorded across 31,415 active 100m cells (100.0% navigable coverage), with a peak cell density of 898 transits/year."
+      },
+      "25km": {
+        "radiusKm": 25,
+        "totalTransits": 10825074,
+        "activeCells": 196318,
+        "totalCells": 196319,
+        "coveragePct": 100.0,
+        "meanActiveDensity": 55.14,
+        "meanOverallDensity": 55.14,
+        "maxDensity": 1465,
+        "medianDensity": 31.0,
+        "p90": 100.0,
+        "p95": 156.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 25 km radius, 10,825,074 annual transits were recorded across 196,318 active 100m cells (100.0% navigable coverage), with a peak cell density of 1,465 transits/year."
+      },
+      "50km": {
+        "radiusKm": 50,
+        "totalTransits": 31856962,
+        "activeCells": 692525,
+        "totalCells": 785347,
+        "coveragePct": 88.2,
+        "meanActiveDensity": 46.0,
+        "meanOverallDensity": 40.56,
+        "maxDensity": 17310,
+        "medianDensity": 21.0,
+        "p90": 66.0,
+        "p95": 116.0,
+        "trafficDensity": "VERY HIGH",
+        "interpretation": "The estimated spill-source region intersects an area of very high vessel traffic. Within a 50 km radius, 31,856,962 annual transits were recorded across 692,525 active 100m cells (88.2% navigable coverage), with a peak cell density of 17,310 transits/year."
+      }
+    }
+  },
+  "overlays": {
+    "gulf-of-mexico": {
+      "imagePath": "/data/ais-transit-gom-density.png",
+      "bounds": {
+        "minLat": 26.000787,
+        "maxLat": 30.500735,
+        "minLon": -93.000513,
+        "maxLon": -86.00084
+      }
+    },
+    "santa-barbara": {
+      "imagePath": "/data/ais-transit-socal-density.png",
+      "bounds": {
+        "minLat": 32.500413,
+        "maxLat": 34.80032,
+        "minLon": -120.500639,
+        "maxLon": -117.000802
+      }
+    },
+    "chesapeake-bay": {
+      "imagePath": "/data/ais-transit-chesapeake-density.png",
+      "bounds": {
+        "minLat": 35.500292,
+        "maxLat": 38.500538,
+        "minLon": -77.200045,
+        "maxLon": -74.200571
+      }
+    }
+  },
+  "intensityLevels": [
+    {
+      "level": "LOW",
+      "range": "1\u20135 transits",
+      "color": "#0077b6",
+      "desc": "Light / occasional vessel traffic"
+    },
+    {
+      "level": "MODERATE",
+      "range": "6\u201320 transits",
+      "color": "#00b4d8",
+      "desc": "Regular shipping fairway transit"
+    },
+    {
+      "level": "HIGH",
+      "range": "21\u201350 transits",
+      "color": "#38bdf8",
+      "desc": "Dense commercial fairway passage"
+    },
+    {
+      "level": "VERY HIGH",
+      "range": "50+ transits",
+      "color": "#e0f2fe",
+      "desc": "Major navigation fairway / peak density"
+    }
+  ]
+}
